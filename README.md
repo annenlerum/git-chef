@@ -1,13 +1,5 @@
-# Git Chef
+# Experiment Branch
 
-Today I became friends with Git.
+Welcome to my secret lab.
 
-Commit = CHAKAM 📸
-
-— Anne
-
-## Progress
-
-- Learned Git
-- Made my first commit
-- CHAKAM 📸
+This should never affect master.
